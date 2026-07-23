@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Om Kailas More — codexom</title>
+<meta name="description" content="Om Kailas More — CS Engineering student, full-stack developer, and builder of AI safety systems. Portfolio and project work." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- circuit trace that runs the length of the page -->
+<svg class="trace-line" width="2" height="100%" viewBox="0 0 2 100" preserveAspectRatio="none" aria-hidden="true">
+  <line x1="1" y1="0" x2="1" y2="100" />
+</svg>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <a href="#top" class="nav__mark">codex<span class="nav__mark-accent">om</span></a>
+  <nav class="nav__links">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <a href="#contact" class="nav__cta">let's talk</a>
+  <button class="nav__burger" id="navBurger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">about</a>
+  <a href="#skills">skills</a>
+  <a href="#projects">projects</a>
+  <a href="#contact">contact</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero__content">
+    <p class="eyebrow">// second-year cse student</p>
+    <h1 class="hero__title">
+      <span class="line">Om Kailas</span>
+      <span class="line">More<span class="hero__dot">.</span></span>
+    </h1>
+    <p class="hero__tagline">CS Engineering Student &amp; Full-Stack Developer</p>
+    <p class="hero__sub">I build things that sit between hardware and intelligence — drowsiness sensors that watch the road, and passive systems that watch out for people. Currently studying at MIT School of Computing, Pune.</p>
+    <div class="hero__actions">
+      <a href="#projects" class="btn btn--primary">View Projects</a>
+      <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+    </div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">
+    <span>scroll</span>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section about" id="about">
+  <div class="section__head">
+    <p class="eyebrow">// about</p>
+    <h2>Grounded in fundamentals,<br>built for the applied stuff.</h2>
+  </div>
+  <div class="about__grid">
+    <div class="about__text">
+      <p>I'm Om — a Computer Science &amp; Engineering student who likes to finish what most people leave as a slide deck. Give me a problem and I'll usually end up prototyping it: a circuit on a breadboard, a model in a notebook, or a working demo before the deadline forces it.</p>
+      <p>My work sits at the intersection of embedded systems and applied AI — sensors that detect real-world danger, and software that reacts to it fast enough to matter. I care about the last mile: not just whether something works, but whether someone would actually trust it.</p>
+    </div>
+    <div class="about__card">
+      <p class="about__card-label">// education</p>
+      <div class="about__card-row">
+        <h3>MIT School of Computing</h3>
+        <span class="about__card-year">2025 — 2029</span>
+      </div>
+      <p class="about__card-sub">MIT-ADT University, Pune</p>
+      <p class="about__card-detail">B.Tech, Computer Science &amp; Engineering<br>Class SY19 · Batch A · Sem I, AY 2026–27</p>
+      <div class="about__card-divider"></div>
+      <p class="about__card-focus">Focus areas: Data Structures, Digital Electronics, Mathematical Foundations, Engineering Physics</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section skills" id="skills">
+  <div class="section__head">
+    <p class="eyebrow">// stack</p>
+    <h2>Modules I build with.</h2>
+  </div>
+
+  <div class="skills__grid">
+    <div class="skill-module">
+      <p class="skill-module__label">01 · languages</p>
+      <div class="skill-module__tags">
+        <span>C</span><span>C++</span><span>Python</span><span>Java</span>
+      </div>
+    </div>
+    <div class="skill-module">
+      <p class="skill-module__label">02 · web</p>
+      <div class="skill-module__tags">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+      </div>
+    </div>
+    <div class="skill-module">
+      <p class="skill-module__label">03 · tools &amp; design</p>
+      <div class="skill-module__tags">
+        <span>Figma</span><span>Google AI Studio</span><span>Git / GitHub</span>
+      </div>
+    </div>
+    <div class="skill-module skill-module--learning">
+      <p class="skill-module__label">04 · currently learning</p>
+      <div class="skill-module__tags">
+        <span>React (deep dive)</span><span>Advanced Java</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section projects" id="projects">
+  <div class="section__head">
+    <p class="eyebrow">// projects</p>
+    <h2>Two systems, one instinct:<br>catch the problem before it lands.</h2>
+  </div>
+
+  <div class="project-card">
+    <div class="project-card__index">01</div>
+    <div class="project-card__body">
+      <p class="project-card__eyebrow">AI · passive safety</p>
+      <h3>Sahaay</h3>
+      <p>An AI-powered passive safety system that watches for signs of danger during ride-sharing trips — without requiring the passenger to lift a finger. I led development and design end-to-end: research, information architecture, an Awwwards-style 3D landing site, and a full jury-ready report.</p>
+      <div class="project-card__tags">
+        <span>AI Detection</span><span>Figma</span><span>Design Thinking</span><span>Lead Dev</span>
+      </div>
+      <a href="https://github.com/omkailasmore" class="project-card__link" target="_blank" rel="noopener">View on GitHub →</a>
+    </div>
+  </div>
+
+  <div class="project-card">
+    <div class="project-card__index">02</div>
+    <div class="project-card__body">
+      <p class="project-card__eyebrow">Embedded · driver safety</p>
+      <h3>DriveSafe</h3>
+      <p>An ESP8266-based driver drowsiness detection system, built as a group project from the circuit up. Covers component-level hardware design, real-time detection logic, and the technical documentation that got it through jury review.</p>
+      <div class="project-card__tags">
+        <span>ESP8266</span><span>Embedded C</span><span>Hardware</span><span>Team Project</span>
+      </div>
+      <a href="https://github.com/omkailasmore" class="project-card__link" target="_blank" rel="noopener">View on GitHub →</a>
+    </div>
+  </div>
+
+  <a href="https://github.com/omkailasmore" class="more-projects" target="_blank" rel="noopener">
+    See more on GitHub <span>→</span>
+  </a>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact" id="contact">
+  <div class="contact__inner">
+    <p class="eyebrow">// contact</p>
+    <h2>Building something?<br>Let's talk.</h2>
+    <p class="contact__sub">Open to internships, collaborations, and interesting problems.</p>
+    <a href="mailto:omkailasmore@gmail.com" class="contact__email">omkailasmore@gmail.com</a>
+    <div class="contact__links">
+      <a href="https://github.com/omkailasmore" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/om-more-72ab85374" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <footer class="footer">
+    <span>© 2026 Om Kailas More</span>
+    <span class="footer__mark">codex<span class="nav__mark-accent">om</span></span>
+  </footer>
+</section>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="js/hero3d.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
